@@ -1,0 +1,61 @@
+{
+  "name": "@gdna/marketplace-builder",
+  "version": "1.0.0",
+  "description": "Generalized AWS Marketplace landing page builder - create professional SaaS landing pages with ease",
+  "main": "lib/index.js",
+  "bin": {
+    "marketplace-builder": "./bin/cli.js",
+    "mb": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "node lib/builder.js",
+    "generate": "node lib/generator.js",
+    "deploy": "node lib/deployer.js",
+    "init": "node lib/init.js",
+    "dev": "node lib/dev-server.js",
+    "validate": "node lib/validator.js",
+    "publish": "npm publish --access public"
+  },
+  "keywords": [
+    "aws",
+    "marketplace",
+    "landing-pages",
+    "saas",
+    "template",
+    "builder",
+    "cloudformation",
+    "s3",
+    "cloudfront",
+    "generator"
+  ],
+  "author": "GDNA <will@gdna.io>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.0",
+    "fs-extra": "^11.1.0",
+    "mustache": "^4.2.0",
+    "yaml": "^2.3.0",
+    "express": "^4.18.0",
+    "chokidar": "^3.5.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gdnawill/gdna-marketplace-builder.git"
+  },
+  "homepage": "https://github.com/gdnawill/gdna-marketplace-builder#readme",
+  "files": [
+    "lib/",
+    "bin/",
+    "templates/",
+    "examples/",
+    "README.md"
+  ]
+}
